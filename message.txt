@@ -1,0 +1,23 @@
+
+            <body>
+                <h1>📊 RANKING GLOBAL</h1>
+                <p class="subtitle">Los miembros más activos de la comunidad</p>
+                
+                <div class="auth-section">${loginButton}</div>
+
+                <div class="global-stats">
+                    <div class="stat-card"><i class="fas fa-users"></i><h4>${totalMiembros}</h4><span>Miembros</span></div>
+                    <div class="stat-card"><i class="fas fa-comments"></i><h4>${totalMensajes}</h4><span>Mensajes</span></div>
+                    <div class="stat-card"><i class="fas fa-microphone"></i><h4>${totalVoz}m</h4><span>En Voz</span></div>
+                </div>
+
+                <div class="podium-container">
+                    ${podiumHTML || '<p style="color:#666; grid-column: span 3;">No hay suficientes datos para el podio.</p>'}
+                </div>
+
+                <div class="grid-container">
+                    ${listaHTML || '<div class="user-card" style="justify-content:center; color:#555;">¡Aún no hay más puestos registrados!</div>'}
+                </div>
+            </body>
+            </html>
+      
